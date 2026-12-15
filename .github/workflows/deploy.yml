@@ -24,6 +24,13 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
+      - name: Verify Supabase configuration
+        run: |
+          test -n "$VITE_SUPABASE_URL" || { echo "::error::Add the VITE_SUPABASE_URL Actions secret."; exit 1; }
+          test -n "$VITE_SUPABASE_ANON_KEY" || { echo "::error::Add the VITE_SUPABASE_ANON_KEY Actions secret."; exit 1; }
+        env:
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
       - run: npm run build
         env:
           VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
