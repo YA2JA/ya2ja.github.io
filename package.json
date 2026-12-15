@@ -1,0 +1,30 @@
+{
+  "name": "ya2ja.github.io",
+  "version": "1.0.0",
+  "description": "Application d'entraînement orthographique avec Svelte et Supabase",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YA2JA/ya2ja.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/YA2JA/ya2ja.github.io/issues"
+  },
+  "homepage": "https://github.com/YA2JA/ya2ja.github.io#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "chart.js": "^4.6.3",
+    "svelte": "^5.61.1",
+    "vite": "^8.4.4"
+  }
+}

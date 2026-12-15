@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "segments": [
+      { "text": "Les fleurs que j'ai ", "option": null },
+      { "text": "cueilli", "option": "A" },
+      { "text": " ce matin ", "option": null },
+      { "text": "sentent", "option": "B" },
+      { "text": " vraiment ", "option": null },
+      { "text": "bons", "option": "C" },
+      { "text": ".", "option": null }
+    ],
+    "correct_answer": ["A", "C"],
+    "explanation": "Le participe passé s'accorde avec « les fleurs » : cueillies. Ici, « bon » est un adverbe invariable : sentent bon."
+  },
+  {
+    "id": 2,
+    "segments": [
+      { "text": "Les décisions qu'elles ont ", "option": null },
+      { "text": "pris", "option": "A" },
+      { "text": " seront annoncées ", "option": null },
+      { "text": "demain", "option": "B" },
+      { "text": " à toute l'équipe", "option": "C" },
+      { "text": ".", "option": null }
+    ],
+    "correct_answer": ["A"],
+    "explanation": "Le COD « les décisions » est placé avant le participe passé : il faut écrire « prises »."
+  },
+  {
+    "id": 3,
+    "segments": [
+      { "text": "Leurs dossiers sont ", "option": null },
+      { "text": "prêts", "option": "A" },
+      { "text": " et ils ", "option": null },
+      { "text": "partiront", "option": "B" },
+      { "text": " demain ", "option": null },
+      { "text": "ensemble", "option": "C" },
+      { "text": ".", "option": null }
+    ],
+    "correct_answer": ["D"],
+    "explanation": "La phrase ne contient aucune faute."
+  }
+]
